@@ -84,7 +84,7 @@
       "title": "Atualização de Tempo de Execução de LM Disponível!"
     },
     "updatedToast": {
-      "title": " ✅ Tempo de Execução de LM Atualizado: {{runtime}} → v{{version}}",
+      "title": " ✅ Tempo de Execução de LM Atualizado: {{runtime}} → {{version}}",
       "preferencesUpdated": "Modelos do tipo {{compatibilityTypes}} recém-carregados usarão o tempo de execução atualizado."
     },
     "noAvx2ErrorMessage": "Todos os Tempos de Execução de LM atualmente requerem uma CPU com suporte a AVX2.",

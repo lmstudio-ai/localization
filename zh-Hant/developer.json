@@ -68,7 +68,7 @@
             "title": "LM運行時有更新！"
         },
         "updatedToast": {
-            "title": " ✅ LM運行時已更新：{{runtime}} → v{{version}}",
+            "title": " ✅ LM運行時已更新：{{runtime}} → {{version}}",
             "preferencesUpdated": "新載入的 {{compatibilityTypes}} 模型將使用更新後的運行時。"
         },
         "noAvx2ErrorMessage": "目前所有LM運行時都需支援AVX2的CPU",

@@ -84,7 +84,7 @@
       "title": "Nuashonrú Am Rith LM ar Fáil!"
     },
     "updatedToast": {
-      "title": "✅ Nuashonraithe Am Rith LM: {{runtime}} → v{{version}}",
+      "title": "✅ Nuashonraithe Am Rith LM: {{runtime}} → {{version}}",
       "preferencesUpdated": "Úsáidfidh samhlacha {{compatibilityTypes}} atá luchtaithe le déanaí an t-am rite nuashonraithe."
     },
     "noAvx2ErrorMessage": "Éilíonn gach Am Rith LM LAP le tacaíocht AVX2 faoi láthair.",

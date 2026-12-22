@@ -84,7 +84,7 @@
       "title": "LM रनटाइम अपडेट उपलब्ध!"
     },
     "updatedToast": {
-      "title": " ✅ LM रनटाइम अपडेट केले: {{runtime}} → v{{version}}",
+      "title": " ✅ LM रनटाइम अपडेट केले: {{runtime}} → {{version}}",
       "preferencesUpdated": "नवीन लोड केलेली {{compatibilityTypes}} मॉडेल्स अपडेट केलेले रनटाइम वापरतील."
     },
     "noAvx2ErrorMessage": "सर्व LM रनटाइम्सना सध्या AVX2 समर्थनासह CPU आवश्यक आहे",

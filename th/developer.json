@@ -74,7 +74,7 @@
       "title": "มีการอัปเดตรันไทม์ LM!"
     },
     "updatedToast": {
-      "title": " ✅ อัปเดตรันไทม์ LM แล้ว: {{runtime}} → v{{version}}",
+      "title": " ✅ อัปเดตรันไทม์ LM แล้ว: {{runtime}} → {{version}}",
       "preferencesUpdated": "โมเดล {{compatibilityTypes}} ที่โหลดใหม่จะใช้รันไทม์ที่อัปเดตแล้ว"
     },
     "noAvx2ErrorMessage": "รันไทม์ LM ทั้งหมดในปัจจุบันต้องการ CPU ที่รองรับ AVX2",

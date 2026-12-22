@@ -93,7 +93,7 @@
       "title": "LM Runtime Update Available!"
     },
     "updatedToast": {
-      "title": " ✅ LM Runtime Updated: {{runtime}} → v{{version}}",
+      "title": " ✅ LM Runtime Updated: {{runtime}} → {{version}}",
       "preferencesUpdated": "Newly loaded {{compatibilityTypes}} models will use the updated runtime."
     },
     "noAvx2ErrorMessage": "All LM Runtimes currently require a CPU with AVX2 support",

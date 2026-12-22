@@ -84,7 +84,7 @@
       "title": "LM 运行环境更新可用！"
     },
     "updatedToast": {
-      "title": " ✅ LM 运行环境已更新：{{runtime}} → v{{version}}",
+      "title": " ✅ LM 运行环境已更新：{{runtime}} → {{version}}",
       "preferencesUpdated": "新加载的 {{compatibilityTypes}} 模型将使用更新后的运行环境。"
     },
     "noAvx2ErrorMessage": "所有 LM 运行环境当前都需要支持 AVX2 指令集的 CPU",

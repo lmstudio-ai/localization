@@ -74,7 +74,7 @@
       "title": "LM 런타임 업데이트 가능!"
     },
     "updatedToast": {
-      "title": " ✅ LM 런타임 업데이트됨: {{runtime}} → v{{version}}",
+      "title": " ✅ LM 런타임 업데이트됨: {{runtime}} → {{version}}",
       "preferencesUpdated": "새로 로드된 {{compatibilityTypes}} 모델은 업데이트된 런타임을 사용합니다."
     },
     "noAvx2ErrorMessage": "현재 모든 LM 런타임은 AVX2를 지원하는 CPU가 필요합니다",
