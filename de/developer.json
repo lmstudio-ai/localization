@@ -74,7 +74,7 @@
       "title": "LM-Laufzeit-Update verfügbar!"
     },
     "updatedToast": {
-      "title": " ✅ LM-Laufzeit aktualisiert: {{runtime}} → v{{version}}",
+      "title": " ✅ LM-Laufzeit aktualisiert: {{runtime}} → {{version}}",
       "preferencesUpdated": "Neu geladene {{compatibilityTypes}}-Modelle verwenden die aktualisierte Laufzeit."
     },
     "noAvx2ErrorMessage": "Alle LM-Laufzeiten erfordern derzeit eine CPU mit AVX2-Unterstützung",

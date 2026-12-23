@@ -74,7 +74,7 @@
       "title": "Доступно обновление LM Runtime!"
     },
     "updatedToast": {
-      "title": " ✅ LM Runtime обновлен: {{runtime}} → v{{version}}",
+      "title": " ✅ LM Runtime обновлен: {{runtime}} → {{version}}",
       "preferencesUpdated": "Новые загруженные модели с {{compatibilityTypes}} будут использовать обновленный runtime."
     },
     "noAvx2ErrorMessage": "Все LM Runtimes требуют процессора с AVX2",

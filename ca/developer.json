@@ -84,7 +84,7 @@
       "title": "Actualització de l'Entorn d'Execució LM Disponible!"
     },
     "updatedToast": {
-      "title": " ✅ Entorn d'Execució LM Actualitzat: {{runtime}} → v{{version}}",
+      "title": " ✅ Entorn d'Execució LM Actualitzat: {{runtime}} → {{version}}",
       "preferencesUpdated": "Models {{compatibilityTypes}} carregats a partir d'ara utilitzaran l'entorn d'execució actualitzat."
     },
     "noAvx2ErrorMessage": "Tots els entorns d'execució LM requereixen una CPU que suporti AVX2",

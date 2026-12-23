@@ -84,7 +84,7 @@
       "title": "LMランタイムのアップデートがあります！"
     },
     "updatedToast": {
-      "title": " ✅ LMランタイムが更新されました: {{runtime}} → v{{version}}",
+      "title": " ✅ LMランタイムが更新されました: {{runtime}} → {{version}}",
       "preferencesUpdated": "新しくロードされた{{compatibilityTypes}}モデルは更新されたランタイムを使用します。"
     },
     "noAvx2ErrorMessage": "すべてのLMランタイムは現在AVX2対応CPUが必要です",

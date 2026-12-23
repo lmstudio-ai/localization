@@ -84,7 +84,7 @@
       "title": "LM 執行階段更新可用！"
     },
     "updatedToast": {
-      "title": " ✅ LM 執行階段已更新：{{runtime}} → v{{version}}",
+      "title": " ✅ LM 執行階段已更新：{{runtime}} → {{version}}",
       "preferencesUpdated": "新載入的 {{compatibilityTypes}} 模型將使用更新後的執行階段。"
     },
     "noAvx2ErrorMessage": "所有 LM 執行階段目前需要支援 AVX2 的 CPU",

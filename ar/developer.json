@@ -74,7 +74,7 @@
       "title": "تحديث بيئة تشغيل LM متاح!"
     },
     "updatedToast": {
-      "title": " ✅ تم تحديث بيئة تشغيل LM: {{runtime}} → v{{version}}",
+      "title": " ✅ تم تحديث بيئة تشغيل LM: {{runtime}} → {{version}}",
       "preferencesUpdated": "ستستخدم النماذج المحملة حديثاً من نوع {{compatibilityTypes}} بيئة التشغيل المحدثة."
     },
     "noAvx2ErrorMessage": "تتطلب جميع بيئات تشغيل LM حالياً معالجاً يدعم AVX2",

@@ -84,7 +84,7 @@
 			"title": "Uppdatering av LM-körmiljö tillgänglig!"
 		},
 		"updatedToast": {
-			"title": "✅ LM-körmiljö uppdaterad: {{runtime}} → v{{version}}",
+			"title": "✅ LM-körmiljö uppdaterad: {{runtime}} → {{version}}",
 			"preferencesUpdated": "Nyligen inlästa {{compatibilityTypes}} modeller kommer att använda den uppdaterade körmiljön."
 		},
 		"noAvx2ErrorMessage": "Alla LM-körmiljöer kräver för närvarande en CPU med AVX2-stöd",
